@@ -2,7 +2,7 @@
 /**
  * Tony Ford's Free Image Gallery - Web Installer (entry point)
  * by Anthony W. Ford, Jr. (Tony Ford) - awfordjr@gmail.com
- * Free for non-commercial use only. See LICENSE.txt.
+ * Freeware, free for anyone. See LICENSE.txt.
  *
  * This tiny file is deliberately written in old-style PHP so that even a very old server can
  * show a friendly message instead of a cryptic "syntax error". The real installer is inc/installer.php.

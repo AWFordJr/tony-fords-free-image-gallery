@@ -2,7 +2,7 @@ TONY FORD'S FREE IMAGE GALLERY
 by Anthony W. Ford, Jr. (Tony Ford) - awfordjr@gmail.com
 TonyFord.us  ·  TonyFord.vip
 Version 1.0.1
-Free for non-commercial use. See LICENSE.txt.
+Freeware, free for anyone. See LICENSE.txt.
 ==========================================================
 
 A free, self-hosted photo & image gallery written in PHP and MySQL/MariaDB.

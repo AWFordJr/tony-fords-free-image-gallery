@@ -2,7 +2,7 @@
 /**
  * Tony Ford's Free Image Gallery - optional demo content
  * by Anthony W. Ford, Jr. (Tony Ford) - awfordjr@gmail.com
- * Free for non-commercial use only. See LICENSE.txt.
+ * Freeware, free for anyone. See LICENSE.txt.
  *
  * Fills a freshly installed gallery with example categories, sub-categories and
  * ORIGINAL abstract pictures that are drawn right here with PHP's GD library

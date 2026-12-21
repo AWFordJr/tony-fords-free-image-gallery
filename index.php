@@ -2,7 +2,7 @@
 /**
  * Tony Ford's Free Image Gallery - front controller
  * by Anthony W. Ford, Jr. (Tony Ford) - awfordjr@gmail.com
- * Free for non-commercial use only. See LICENSE.txt.
+ * Freeware, free for anyone. See LICENSE.txt.
  */
 declare(strict_types=1);
 

@@ -3,17 +3,19 @@ Tony Ford's Free Image Gallery - License
 Copyright (c) Anthony W. Ford, Jr. (Tony Ford) - awfordjr@gmail.com
 All rights reserved, except for the permissions granted below.
 
-Tony Ford's Free Image Gallery is FREE for NON-COMMERCIAL use.
+Tony Ford's Free Image Gallery is FREEWARE. It is not open source.
+Anyone, including businesses, may use it free.
 
 YOU MAY
-  - Download, install and run it for personal, family, hobby, club, school,
-    church, community and other non-commercial galleries.
+  - Download, install and run it for any gallery: personal, family, hobby,
+    club, school, church, community or business.
   - Share the unmodified, complete package with others, free of charge,
     with this license and all credits left exactly as they are.
 
 YOU MAY NOT
   - Sell it, rent it, or charge anyone for it or for access to it.
-  - Use it to make a profit or run it as part of a for-profit venture.
+  - Make money or profit of any kind from the gallery itself, or share it
+    with or inside paid content.
   - Modify, adapt, translate, or create derivative versions of the code,
     themes, or artwork.
   - Remove or change the footer credit, the branding, the license, or any

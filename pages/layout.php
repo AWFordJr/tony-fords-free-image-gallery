@@ -103,7 +103,7 @@ $nav = [
   <div class="foot-in">
     <img src="<?= e(asset('img/logo-64.png')) ?>" alt="" width="40" height="40" loading="lazy">
     <p class="credit"><?= credit_html() ?></p>
-    <p class="muted small"><a href="<?= e(url('about')) ?>">About</a> · Free for non-commercial use. v<?= e(TFG_VERSION) ?></p>
+    <p class="muted small"><a href="<?= e(url('about')) ?>">About</a> · Freeware, free for anyone. v<?= e(TFG_VERSION) ?></p>
   </div>
 </footer>
 

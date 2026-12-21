@@ -2,7 +2,7 @@
 
 **A free, self-hosted image gallery in PHP + MySQL/MariaDB.** Share your pictures as the only poster (**Single owner**) or let everybody sign up and share (**Open registration**) - you choose in the installer and can change it any time in *Admin → Settings*.
 
-by **Anthony W. Ford, Jr. (Tony Ford)** - awfordjr@gmail.com · [TonyFord.us](https://TonyFord.us) · [TonyFord.vip](https://TonyFord.vip) · Free for **non-commercial** use (see [License](#license)).
+by **Anthony W. Ford, Jr. (Tony Ford)** - awfordjr@gmail.com · [TonyFord.us](https://TonyFord.us) · [TonyFord.vip](https://TonyFord.vip) · Freeware, free for anyone (see [License](#license)).
 
 ![Toxic Rain theme](screenshots/home-toxic-rain.png)
 
@@ -75,7 +75,7 @@ She quietly picks a comfortable grid density and a starting theme from screen si
 - **1.0.0** — First public release.
 
 ## License
-Free for **non-commercial** use only. No selling, no profit, **no modifications**, no taking credit - keep the footer credit and credit **Tony Ford (awfordjr@gmail.com)**. Full text: [LICENSE.txt](LICENSE.txt).
+Freeware, not open source. Anyone, including businesses, may use it free. No selling, no profit, no sharing in paid content, **no modifications**, no taking credit - keep the footer credit and credit **Tony Ford (awfordjr@gmail.com)**. Full text: [LICENSE.txt](LICENSE.txt).
 
 ---
 Tony Ford's Free Image Gallery by Anthony W. Ford, Jr. (Tony Ford) - awfordjr@gmail.com · TonyFord.us · TonyFord.vip

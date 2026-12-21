@@ -65,6 +65,6 @@ $sisters = ['Red', 'Sassy', 'Xeno', 'V', 'Cricket', 'Izzy', 'Kitty', 'Ashara', '
         <li><?= e($name) ?></li>
       <?php endforeach; ?>
     </ul>
-    <p class="muted small">Free for non-commercial use. See <a href="<?= e(base_path()) ?>/LICENSE.txt">LICENSE.txt</a>. v<?= e(TFG_VERSION) ?></p>
+    <p class="muted small">Freeware, free for anyone. See <a href="<?= e(base_path()) ?>/LICENSE.txt">LICENSE.txt</a>. v<?= e(TFG_VERSION) ?></p>
   </section>
 </article>

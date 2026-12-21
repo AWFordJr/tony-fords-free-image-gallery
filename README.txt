@@ -1,6 +1,6 @@
 TONY FORD'S FREE IMAGE GALLERY
 by Anthony W. Ford, Jr. (Tony Ford) - awfordjr@gmail.com
-TonyFord.us  ·  TonyFord.vip
+TonyFord.us  ·  SourceForge
 Version 1.0.1
 Freeware, free for anyone. See LICENSE.txt.
 ==========================================================
@@ -72,12 +72,10 @@ HELPER AI
   described on the About page.
 
 CHANGELOG
-  1.0.1 (November 10, 2026) - About page with The Team's Ideas (all 10 themes
-  plus the overall gallery design and script credited to Kitty; Single owner /
-  Open registration, subcategories, and branding credited to Tony; the About
-  page and helper AI credited to Synci); on-device helper AI that works
+  1.0.1 (November 10, 2026) - About page with The Team's Ideas and a
+  thank-you to Tony's AI family; on-device helper AI that works
   silently (last album remembered with no visible hint); TonyFord.us and
-  TonyFord.vip in the footer and About credits.
+  SourceForge in the footer and About credits.
   1.0.0 - First public release.
 
 
@@ -88,4 +86,4 @@ SECURITY
   names, and stored where scripts cannot run.
 
 HELP
-  Tony Ford - awfordjr@gmail.com · https://TonyFord.us · https://TonyFord.vip
+  Tony Ford - awfordjr@gmail.com · https://TonyFord.us · https://sourceforge.net/u/awfordjr/profile/

@@ -2,7 +2,7 @@
 
 **A free, self-hosted image gallery in PHP + MySQL/MariaDB.** Share your pictures as the only poster (**Single owner**) or let everybody sign up and share (**Open registration**) - you choose in the installer and can change it any time in *Admin → Settings*.
 
-**By Anthony W. Ford, Jr. (Tony Ford) & AI Team** - awfordjr@gmail.com · [TonyFord.us](https://TonyFord.us) · [TonyFord.vip](https://TonyFord.vip) · Freeware, free for anyone (see [License](#license)).
+**By Anthony W. Ford, Jr. (Tony Ford) & AI Team** - awfordjr@gmail.com · [TonyFord.us](https://TonyFord.us) · [SourceForge](https://sourceforge.net/u/awfordjr/profile/) · Freeware, free for anyone (see [License](#license)).
 
 ![Toxic Rain theme](screenshots/home-toxic-rain.png)
 
@@ -71,11 +71,11 @@ A small helper runs in the visitor's browser. She is rule- and stat-based (no ma
 She quietly picks a comfortable grid density and a starting theme from screen size, device pixel ratio, pointer type, and `prefers-color-scheme` / `prefers-reduced-motion`. She never overrides a theme or layout the visitor has already chosen. She remembers the last album they opened silently (no on-screen hint), and she may preload a few nearby pictures (a small cap, and never on a Save-Data connection). Visitors cannot turn her off; she is described openly on the About page.
 
 ## Changelog
-- **1.0.1** (November 10, 2026) — About page “Made by Humans & AI Together” with The Team’s Ideas (all 10 themes plus the overall gallery design and script credited to Kitty; Single owner / Open registration, subcategories, and branding credited to Tony; the About page and helper AI credited to Synci); on-device helper AI that works silently (grid density, starting theme, last album remembered with no visible hint, smart preload); TonyFord.us and TonyFord.vip added next to awfordjr@gmail.com in the footer and About credits.
+- **1.0.1** (November 10, 2026) — About page “Made by Humans & AI Together” with The Team’s Ideas with a thank-you to Tony's AI family; on-device helper AI that works silently (grid density, starting theme, last album remembered with no visible hint, smart preload); TonyFord.us and SourceForge links added next to awfordjr@gmail.com in the footer and About credits.
 - **1.0.0** — First public release.
 
 ## License
 Freeware, not open source. Anyone, including businesses, may use it free. No selling, no profit, no sharing in paid content, **no modifications**, no taking credit - keep the footer credit and credit **Tony Ford (awfordjr@gmail.com)**. Full text: [LICENSE.txt](LICENSE.txt).
 
 ---
-Tony Ford's Free Image Gallery by Anthony W. Ford, Jr. (Tony Ford) - awfordjr@gmail.com · TonyFord.us · TonyFord.vip
+Tony Ford's Free Image Gallery by Anthony W. Ford, Jr. (Tony Ford) & AI Team - awfordjr@gmail.com · TonyFord.us · SourceForge

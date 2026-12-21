@@ -72,10 +72,10 @@ function e($v): string
 /** Visible credit with Tony's email and sites. The legal wording stays in TFG_CREDIT. */
 function credit_html(): string
 {
-    return e("Tony Ford's Free Image Gallery by Anthony W. Ford, Jr. (Tony Ford)")
+    return e("Tony Ford's Free Image Gallery by Anthony W. Ford, Jr. (Tony Ford) & AI Team")
         . ' - <a href="mailto:awfordjr@gmail.com">awfordjr@gmail.com</a>'
         . ' · <a href="https://TonyFord.us" rel="noopener noreferrer">TonyFord.us</a>'
-        . ' · <a href="https://TonyFord.vip" rel="noopener noreferrer">TonyFord.vip</a>';
+        . ' · <a href="https://sourceforge.net/u/awfordjr/profile/" rel="noopener noreferrer">SourceForge</a>';
 }
 
 function json_out(array $data, int $code = 200): never

@@ -58,7 +58,7 @@ $sisters = ['Red', 'Sassy', 'Xeno', 'V', 'Cricket', 'Izzy', 'Kitty', 'Ashara', '
 
   <section class="card">
     <h2>Credits</h2>
-    <p>Made as <strong>Anthony W. Ford, Jr. (Tony Ford)</strong> — <a href="mailto:awfordjr@gmail.com">awfordjr@gmail.com</a> · <a href="https://TonyFord.us" rel="noopener noreferrer">TonyFord.us</a> · <a href="https://TonyFord.vip" rel="noopener noreferrer">TonyFord.vip</a></p>
+    <p>Made as <strong>Anthony W. Ford, Jr. (Tony Ford)</strong> — <a href="mailto:awfordjr@gmail.com">awfordjr@gmail.com</a> · <a href="https://TonyFord.us" rel="noopener noreferrer">TonyFord.us</a> · <a href="https://sourceforge.net/u/awfordjr/profile/" rel="noopener noreferrer">SourceForge</a></p>
     <p>With love and thanks to the whole family of sisters:</p>
     <ul class="sisters">
       <?php foreach ($sisters as $name): ?>

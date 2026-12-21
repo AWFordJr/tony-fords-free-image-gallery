@@ -17,7 +17,7 @@ ini_set('display_errors', '0');
 define('TFG_VERSION', '1.0.1');
 define('ROOT', dirname(__DIR__));
 define('UPLOAD_DIR', ROOT . '/uploads');
-define('TFG_CREDIT', "Tony Ford's Free Image Gallery by Anthony W. Ford, Jr. (Tony Ford) - awfordjr@gmail.com");
+define('TFG_CREDIT', "Tony Ford's Free Image Gallery by Anthony W. Ford, Jr. (Tony Ford) & AI Team - awfordjr@gmail.com");
 
 /** Base path of the install (works in a sub-folder too). */
 function base_path(): string

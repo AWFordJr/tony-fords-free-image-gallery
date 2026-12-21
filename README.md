@@ -2,7 +2,7 @@
 
 **A free, self-hosted image gallery in PHP + MySQL/MariaDB.** Share your pictures as the only poster (**Single owner**) or let everybody sign up and share (**Open registration**) - you choose in the installer and can change it any time in *Admin → Settings*.
 
-by **Anthony W. Ford, Jr. (Tony Ford)** - awfordjr@gmail.com · [TonyFord.us](https://TonyFord.us) · [TonyFord.vip](https://TonyFord.vip) · Freeware, free for anyone (see [License](#license)).
+**By Anthony W. Ford, Jr. (Tony Ford) & AI Team** - awfordjr@gmail.com · [TonyFord.us](https://TonyFord.us) · [TonyFord.vip](https://TonyFord.vip) · Freeware, free for anyone (see [License](#license)).
 
 ![Toxic Rain theme](screenshots/home-toxic-rain.png)
 
